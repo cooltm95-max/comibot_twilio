@@ -1,0 +1,98 @@
+[
+  {
+    "name": "saludo",
+    "utterances": [
+      "hola",
+      "buenas",
+      "buenos dias",
+      "buenas tardes",
+      "comibot",
+      "inicio",
+      "menu"
+    ],
+    "response": "Hola 👋, soy ComiBot, asistente de la Comisaría de Familia de [MUNICIPALITY]. Tu información es confidencial."
+  },
+  {
+    "name": "violencia_intrafamiliar",
+    "utterances": [
+      "me estan agrediendo",
+      "me están agrediendo",
+      "me maltratan",
+      "mi pareja me pegó",
+      "maltrato",
+      "violencia",
+      "me golpearon",
+      "me estan pegando",
+      "me están pegando"
+    ],
+    "response": "La Comisaría de Familia orienta y puede gestionar medidas de protección. Pasos: 1) Orientación inicial; 2) Solicitud de medidas de protección; 3) Derivación a Fiscalía si procede. Para atención inmediata, llama 123."
+  },
+  {
+    "name": "derechos_nna",
+    "utterances": [
+      "mi hijo",
+      "mi hija",
+      "nna",
+      "niño",
+      "niña",
+      "adolescente",
+      "no va a la escuela",
+      "maltrato al menor",
+      "abuso infantil"
+    ],
+    "response": "Si hay vulneración de derechos de niños, niñas o adolescentes, la Comisaría puede solicitar medidas de protección y coordinar con ICBF y Fiscalía. Reúne documentos: cédula, pruebas y datos de testigos."
+  },
+  {
+    "name": "personas_mayores",
+    "utterances": [
+      "persona mayor",
+      "adulto mayor",
+      "mayor de edad maltratado",
+      "abuso a ancianos",
+      "discapacidad",
+      "persona con discapacidad"
+    ],
+    "response": "Las personas mayores y las personas con discapacidad tienen atención prioritaria. La Comisaría articula con redes de salud y servicios sociales para protección y seguimiento."
+  },
+  {
+    "name": "conciliaciones",
+    "utterances": [
+      "conciliacion",
+      "conciliación",
+      "quiero conciliar",
+      "conciliar",
+      "cita conciliación"
+    ],
+    "response": "La conciliación es un mecanismo de resolución. Requisitos: cédulas, pruebas y testigos si aplica. Puedes solicitar cita en la Comisaría para fecha y hora."
+  },
+  {
+    "name": "tramites",
+    "utterances": [
+      "tramites",
+      "trámites",
+      "horario",
+      "direccion",
+      "direccion comisaria",
+      "telefono comisaria",
+      "como llegar"
+    ],
+    "response": "Puedes radicar quejas, solicitar orientación y pedir cita presencial. Contactos: Tel: [COMISARIA_PHONE], Dirección: [COMISARIA_ADDRESS]."
+  },
+  {
+    "name": "derivar_operador",
+    "utterances": [
+      "hablar con humano",
+      "operador",
+      "asesor",
+      "quiero hablar con alguien",
+      "transferir a humano",
+      "hablar con un asesor"
+    ],
+    "response": "Procederemos a transferirte a un asesor humano. Por favor confirma 'Sí' para aceptar la transferencia."
+  },
+  {
+    "name": "fallback",
+    "utterances": [],
+    "response": ""
+  }
+]
